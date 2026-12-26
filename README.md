@@ -1,51 +1,19 @@
-# Hi, I'm Varun 👋
+# Varun Siddaraju
 
-### XR + AI Systems Researcher · Context-Aware Spatial Systems
----
+XR Simulation Engineer, researcher and author. I have worked on virtual and mixed reality since 2016.
 
-## 🚀 What I'm Building
+**What I study:** how an XR system can notice what a person is doing, remember it, and explain a change it makes. I call this work Harmony. It is at an early stage.
 
-* Spatial Intelligence Systems (XR + AI)
-* Harmony Architecture (Perception • Cognition • Memory • Action)
-* Real-world XR/AI products and research prototypes
+**Books**
+- Beginning Windows Mixed Reality Programming, 2nd edition, with Sean Ong (Apress, 2021)
+- [Small Teams, Strong Systems](https://github.com/varunlabs/small-teams-strong-systems) (self-published)
 
----
+**Papers**
+- In Situ Wireless Channel Visualization Using Augmented Reality and Ray Tracing. Sensors 20(3), 690, 2020
+- An Augmented Reality Facet Mapping Technique for Ray Tracing Applications. IARIA ICDT 2018, Best Paper Award
 
-## 🧠 Focus Areas
+**Here on GitHub**
+- [OpenSpatialAI](https://github.com/varunlabs/OpenSpatialAI): early prototypes for memory and adaptive behavior in XR. The work is on the side branches
+- [small-teams-strong-systems](https://github.com/varunlabs/small-teams-strong-systems): the text of the book
 
-* AR/VR (Spatial Computing)
-* AI Systems Design
-* Human-AI Interaction
-* Scalable Product Architectures
-
----
-
-## 🔬 Current Work
-
-* XR + AI prototypes
-* System design for intelligent environments
-* Exploring WebSpatial, PICO, and immersive AI systems
-
----
-
-## Featured Repositories
-
-* [harmony-system-design](https://github.com/varunlabs/harmony-system-design) - Spatial Intelligence framework (XR + AI)
-* [OpenSpatialAI](https://github.com/varunlabs/OpenSpatialAI) - OpenXR-native platform for spatial intelligence and context-aware XR
-* [xr-ai-experiments](https://github.com/varunlabs/xr-ai-experiments) - Experiments and prototypes exploring XR + AI integration
-
----
-
-## 🌐 Connect With Me
-
-* LinkedIn: [linkedin.com/in/varunsiddaraju](https://www.linkedin.com/in/varunsiddaraju/)
-* Personal: [varunsiddaraju.com](https://varunsiddaraju.com)
-* Public Lab: [varuninnovates.com](https://varuninnovates.com)
-* Commercial: [veeruby.com](https://veeruby.com)
-* YouTube: [@varunsiddaraju](https://youtube.com/@varunsiddaraju)
-
----
-
-## ⚡ Vision
-
-Building the future where AI understands and interacts with the physical world through spatial intelligence.
+[Website](https://varunsiddaraju.com) · [Experiments](https://varuninnovates.com) · [LinkedIn](https://www.linkedin.com/in/varunsiddaraju) · [YouTube](https://youtube.com/@varunsiddaraju)
